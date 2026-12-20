@@ -224,3 +224,14 @@ __marimo__/
 #output
 output.lizip
 
+
+#to ignore the data when committing to git
+benchmark/data/
+
+# THESE ARE THE IGNORES OF THE EXTENSION
+
+# to ignore the range_images form comitting
+src/python/SA/data.range_images.npz
+
+# range images
+src/python/SA/data/range_images.npz
